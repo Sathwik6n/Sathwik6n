@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/Sathvik-N">
+<a href="https://linkedin.com/in/Sathwik6n">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://sathwik6n.vercel.app/">
